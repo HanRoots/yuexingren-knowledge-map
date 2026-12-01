@@ -186,13 +186,14 @@ window.LEVEL_LIBRARY = {
       "level": "L1",
       "title": "《奇先生妙小姐上》",
       "valueGoals": "",
-      "knowledgeGoals": "",
+      "knowledgeGoals": "测试上传",
       "abilityGoals": "",
       "abilityInferred": false,
       "id": "l1-book-local-26849c9af7",
       "index": 11,
       "levelIndex": 11,
-      "bookTypes": []
+      "bookTypes": [],
+      "knowledgeTopics": null
     },
     {
       "level": "L1",
