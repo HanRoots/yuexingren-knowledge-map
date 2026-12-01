@@ -122,10 +122,13 @@ const FALLBACK_TYPE = {
   description: "暂未归入单一书籍类型",
 };
 
-const LOCAL_EDITS_STORAGE_KEY = "yuexingren:knowledge-map:local-edits:v1";
-const LOCAL_ADDED_BOOKS_STORAGE_KEY = "yuexingren:knowledge-map:added-books:v1";
-const LOCAL_REMOVED_BOOKS_STORAGE_KEY = "yuexingren:knowledge-map:removed-books:v1";
-const LOCAL_BOOK_ORDER_STORAGE_KEY = "yuexingren:knowledge-map:book-order:v1";
+const LOCAL_DRAFT_PREFIX = "yuexingren:knowledge-map:draft:v2:";
+const LEGACY_DRAFT_KEYS = {
+  edits: "yuexingren:knowledge-map:local-edits:v1",
+  addedBooks: "yuexingren:knowledge-map:added-books:v1",
+  removedBookIds: "yuexingren:knowledge-map:removed-books:v1",
+  bookOrder: "yuexingren:knowledge-map:book-order:v1",
+};
 const EDITABLE_BOOK_FIELDS = [
   "title",
   "knowledgeGoals",
@@ -157,6 +160,7 @@ const els = {
   addBookButton: document.querySelector("#addBookButton"),
   publishEditsButton: document.querySelector("#publishEditsButton"),
   exportEditsButton: document.querySelector("#exportEditsButton"),
+  exportOlderDraftsButton: document.querySelector("#exportOlderDraftsButton"),
   clearEditsButton: document.querySelector("#clearEditsButton"),
   editStatus: document.querySelector("#editStatus"),
   publishDialog: document.querySelector("#publishDialog"),
@@ -199,11 +203,30 @@ const state = {
 
 const baseBookIds = new Set(books.map((book) => book.id));
 const baseBookOrder = books.map((book) => book.id);
-let localEdits = readLocalEdits();
-let localAddedBooks = readLocalAddedBooks();
-let localRemovedBookIds = new Set(readStringArray(LOCAL_REMOVED_BOOKS_STORAGE_KEY));
-let localBookOrder = readStringArray(LOCAL_BOOK_ORDER_STORAGE_KEY);
+const localDraftKey = getLocalDraftKey(publishedLibrary);
+const savedDraft = readStorageJson(localDraftKey) || {};
+const localEdits = sanitizeBookEdits(savedDraft.edits);
+let localAddedBooks = Array.isArray(savedDraft.addedBooks) ? savedDraft.addedBooks.map(sanitizeAddedBook).filter(Boolean) : [];
+const localRemovedBookIds = new Set(sanitizeStringArray(savedDraft.removedBookIds));
+let localBookOrder = sanitizeStringArray(savedDraft.bookOrder);
 let lastPublishedBlobSha = null;
+
+function getLocalDraftKey(source) {
+  const content = buildDataFileContent(source);
+  let hash = 2166136261;
+  for (let i = 0; i < content.length; i += 1) {
+    hash = Math.imul(hash ^ content.charCodeAt(i), 16777619);
+  }
+  return `${LOCAL_DRAFT_PREFIX}${content.length}-${(hash >>> 0).toString(36)}`;
+}
+
+function readStorageJson(key) {
+  try {
+    return JSON.parse(window.localStorage.getItem(key));
+  } catch {
+    return null;
+  }
+}
 
 function sanitizeBookEdit(value) {
   if (!value || typeof value !== "object" || Array.isArray(value)) return null;
@@ -228,30 +251,18 @@ function sanitizeBookEdit(value) {
   return Object.keys(edit).length ? edit : null;
 }
 
-function readLocalEdits() {
-  try {
-    const raw = window.localStorage.getItem(LOCAL_EDITS_STORAGE_KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
-    return Object.fromEntries(
-      Object.entries(parsed)
-        .map(([bookId, value]) => [bookId, sanitizeBookEdit(value)])
-        .filter(([, value]) => value)
-    );
-  } catch {
-    return {};
-  }
+function sanitizeBookEdits(edits) {
+  if (!edits || typeof edits !== "object" || Array.isArray(edits)) return {};
+  return Object.fromEntries(
+    Object.entries(edits)
+      .map(([bookId, value]) => [bookId, sanitizeBookEdit(value)])
+      .filter(([, value]) => value)
+  );
 }
 
-function readStringArray(storageKey) {
-  try {
-    const parsed = JSON.parse(window.localStorage.getItem(storageKey) || "[]");
-    if (!Array.isArray(parsed)) return [];
-    return [...new Set(parsed.filter((value) => typeof value === "string" && value))];
-  } catch {
-    return [];
-  }
+function sanitizeStringArray(values) {
+  if (!Array.isArray(values)) return [];
+  return [...new Set(values.filter((value) => typeof value === "string" && value))];
 }
 
 function sanitizeAddedBook(value) {
@@ -278,16 +289,6 @@ function sanitizeAddedBook(value) {
       : [],
     ...(knowledgeTopics !== undefined ? { knowledgeTopics } : {}),
   };
-}
-
-function readLocalAddedBooks() {
-  try {
-    const parsed = JSON.parse(window.localStorage.getItem(LOCAL_ADDED_BOOKS_STORAGE_KEY) || "[]");
-    if (!Array.isArray(parsed)) return [];
-    return parsed.map(sanitizeAddedBook).filter(Boolean);
-  } catch {
-    return [];
-  }
 }
 
 function applyLocalEdits() {
@@ -346,15 +347,8 @@ function applyLocalChanges() {
 }
 
 function persistStructuralChanges() {
-  localBookOrder = books.map((book) => book.id);
-  window.localStorage.setItem(LOCAL_ADDED_BOOKS_STORAGE_KEY, JSON.stringify(localAddedBooks));
-  window.localStorage.setItem(LOCAL_REMOVED_BOOKS_STORAGE_KEY, JSON.stringify([...localRemovedBookIds]));
-  if (bookOrderDiffersFromBase()) {
-    window.localStorage.setItem(LOCAL_BOOK_ORDER_STORAGE_KEY, JSON.stringify(localBookOrder));
-  } else {
-    localBookOrder = [];
-    window.localStorage.removeItem(LOCAL_BOOK_ORDER_STORAGE_KEY);
-  }
+  localBookOrder = bookOrderDiffersFromBase() ? books.map((book) => book.id) : [];
+  persistLocalDraft();
 }
 
 function bookOrderDiffersFromBase() {
@@ -368,6 +362,18 @@ function hasLocalChanges() {
   );
 }
 
+function getLocalDraft() {
+  return { edits: localEdits, addedBooks: localAddedBooks, removedBookIds: [...localRemovedBookIds], bookOrder: localBookOrder };
+}
+
+function persistLocalDraft() {
+  if (hasLocalChanges()) {
+    window.localStorage.setItem(localDraftKey, JSON.stringify(getLocalDraft()));
+  } else {
+    window.localStorage.removeItem(localDraftKey);
+  }
+}
+
 function saveBookEdit(book) {
   localEdits[book.id] = {
     title: book.title,
@@ -377,7 +383,7 @@ function saveBookEdit(book) {
     knowledgeTopics: Array.isArray(book.knowledgeTopics) ? [...book.knowledgeTopics] : null,
     bookTypes: Array.isArray(book.bookTypes) ? [...book.bookTypes] : [],
   };
-  window.localStorage.setItem(LOCAL_EDITS_STORAGE_KEY, JSON.stringify(localEdits));
+  persistLocalDraft();
 }
 
 function setEditStatus(message) {
@@ -385,33 +391,76 @@ function setEditStatus(message) {
 }
 
 function exportLocalEdits() {
-  const editedBooks = Object.entries(localEdits).map(([id, edit]) => ({ id, ...edit }));
   if (!hasLocalChanges()) {
     setEditStatus("当前没有可导出的修改。");
     return;
   }
 
-  const payload = {
+  const draft = toDraftExport(getLocalDraft());
+  downloadDraft({
     format: "yuexingren-knowledge-map-local-edits",
     version: 2,
     exportedAt: new Date().toISOString(),
-    books: editedBooks,
-    addedBooks: localAddedBooks,
-    removedBookIds: [...localRemovedBookIds],
-    bookOrder: localBookOrder,
+    ...draft,
+  }, "本地修改");
+  setEditStatus(
+    `已导出 ${draft.books.length} 项内容修改、${draft.addedBooks.length} 本新增书目和 ${draft.removedBookIds.length} 本删除书目。`
+  );
+}
+
+function toDraftExport(draft) {
+  return {
+    books: Object.entries(draft.edits || {}).map(([id, edit]) => ({ id, ...edit })),
+    addedBooks: draft.addedBooks || [],
+    removedBookIds: draft.removedBookIds || [],
+    bookOrder: draft.bookOrder || [],
   };
+}
+
+function getOlderDrafts() {
+  const legacyDraft = Object.fromEntries(
+    Object.entries(LEGACY_DRAFT_KEYS).map(([field, key]) => [field, readStorageJson(key)])
+  );
+  const drafts = [["legacy", legacyDraft]];
+  try {
+    const storage = window.localStorage;
+    for (let i = 0; i < storage.length; i += 1) {
+      const key = storage.key(i);
+      if (key?.startsWith(LOCAL_DRAFT_PREFIX) && key !== localDraftKey) {
+        drafts.push([key.slice(LOCAL_DRAFT_PREFIX.length), readStorageJson(key)]);
+      }
+    }
+  } catch {
+    return [];
+  }
+  return drafts
+    .filter(([, draft]) => draft)
+    .map(([sourceVersion, draft]) => ({ sourceVersion, ...toDraftExport(draft) }))
+    .filter((draft) => draft.books.length || draft.addedBooks.length || draft.removedBookIds.length || draft.bookOrder.length);
+}
+
+function exportOlderDrafts() {
+  const drafts = getOlderDrafts();
+  if (!drafts.length) return;
+  downloadDraft({
+    format: "yuexingren-knowledge-map-older-drafts",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    drafts,
+  }, "旧草稿");
+  setEditStatus(`已导出 ${drafts.length} 份旧草稿。`);
+}
+
+function downloadDraft(payload, label) {
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.download = `阅星人学识地图-本地修改-${new Date().toISOString().slice(0, 10)}.json`;
+  link.download = `阅星人学识地图-${label}-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.append(link);
   link.click();
   link.remove();
   URL.revokeObjectURL(url);
-  setEditStatus(
-    `已导出 ${editedBooks.length} 项内容修改、${localAddedBooks.length} 本新增书目和 ${localRemovedBookIds.size} 本删除书目。`
-  );
 }
 
 function clearLocalEdits() {
@@ -419,11 +468,8 @@ function clearLocalEdits() {
     setEditStatus("当前没有本地修改。");
     return;
   }
-  if (!window.confirm("确定恢复线上内容吗？当前浏览器中的内容修改、新增和删除记录都将被清除。")) return;
-  window.localStorage.removeItem(LOCAL_EDITS_STORAGE_KEY);
-  window.localStorage.removeItem(LOCAL_ADDED_BOOKS_STORAGE_KEY);
-  window.localStorage.removeItem(LOCAL_REMOVED_BOOKS_STORAGE_KEY);
-  window.localStorage.removeItem(LOCAL_BOOK_ORDER_STORAGE_KEY);
+  if (!window.confirm("确定恢复线上内容吗？当前版本的本地草稿将被清除。")) return;
+  window.localStorage.removeItem(localDraftKey);
   window.location.reload();
 }
 
@@ -583,11 +629,6 @@ function deleteBook(book) {
   localAddedBooks = localAddedBooks.filter((item) => item.id !== book.id);
   if (baseBookIds.has(book.id)) localRemovedBookIds.add(book.id);
   delete localEdits[book.id];
-  if (Object.keys(localEdits).length) {
-    window.localStorage.setItem(LOCAL_EDITS_STORAGE_KEY, JSON.stringify(localEdits));
-  } else {
-    window.localStorage.removeItem(LOCAL_EDITS_STORAGE_KEY);
-  }
   const bookIndex = books.findIndex((item) => item.id === book.id);
   if (bookIndex >= 0) books.splice(bookIndex, 1);
   state.editingBookId = null;
@@ -1275,7 +1316,13 @@ els.typeSelect.addEventListener("change", (event) => {
 els.editModeButton?.addEventListener("click", () => {
   state.editMode = !state.editMode;
   state.editingBookId = null;
-  setEditStatus(state.editMode && hasLocalChanges() ? "正在编辑本地草稿。" : "");
+  const hasOlderDrafts = state.editMode && getOlderDrafts().length > 0;
+  if (els.exportOlderDraftsButton) els.exportOlderDraftsButton.hidden = !hasOlderDrafts;
+  if (state.editMode && hasLocalChanges()) {
+    setEditStatus("正在编辑基于当前版本的草稿。");
+  } else {
+    setEditStatus(hasOlderDrafts ? "已从线上版本开始编辑。旧草稿可单独导出。" : "");
+  }
   renderHeroStats();
   render();
 });
@@ -1283,6 +1330,7 @@ els.editModeButton?.addEventListener("click", () => {
 els.publishEditsButton?.addEventListener("click", openPublishDialog);
 els.addBookButton?.addEventListener("click", openAddBookDialog);
 els.exportEditsButton?.addEventListener("click", exportLocalEdits);
+els.exportOlderDraftsButton?.addEventListener("click", exportOlderDrafts);
 els.clearEditsButton?.addEventListener("click", clearLocalEdits);
 els.publishForm?.addEventListener("submit", handlePublishSubmit);
 els.closePublishDialogButton?.addEventListener("click", closePublishDialog);
