@@ -557,7 +557,7 @@ function getBookInsertIndex(level, position) {
   const levelBooks = books.filter((book) => book.level === level);
   const targetBook = levelBooks[position - 1];
   if (targetBook) return books.indexOf(targetBook);
-  const lastLevelBook = levelBooks.at(-1);
+  const lastLevelBook = levelBooks[levelBooks.length - 1];
   if (lastLevelBook) return books.indexOf(lastLevelBook) + 1;
   const levelRank = LEVEL_FILTERS.indexOf(level);
   const nextLevelBook = books.find((book) => LEVEL_FILTERS.indexOf(book.level) > levelRank);
@@ -824,10 +824,20 @@ async function hashText(text) {
 }
 
 async function passwordIsValid(password) {
-  if (window.crypto?.subtle && window.TextEncoder) {
-    return (await hashText(password)) === ACCESS_PASSWORD_HASH;
+  const verifyLocally = () => password === atob(ACCESS_PASSWORD_FALLBACK);
+  if (!window.crypto?.subtle || !window.TextEncoder) return verifyLocally();
+
+  let timeout;
+  try {
+    return await Promise.race([
+      hashText(password).then((hash) => hash === ACCESS_PASSWORD_HASH),
+      new Promise((resolve) => { timeout = setTimeout(() => resolve(verifyLocally()), 2000); }),
+    ]);
+  } catch {
+    return verifyLocally();
+  } finally {
+    clearTimeout(timeout);
   }
-  return password === atob(ACCESS_PASSWORD_FALLBACK);
 }
 
 function unlockPage() {
@@ -838,25 +848,47 @@ function unlockPage() {
 }
 
 function initAccessGate() {
+  const submit = els.passwordForm.querySelector('button[type="submit"]');
+  const enterLabel = "进入学识地图";
+  let verifying = false;
   els.passwordInput?.focus();
   els.passwordInput?.addEventListener("input", () => {
     if (els.passwordError) els.passwordError.hidden = true;
   });
-  els.passwordForm?.addEventListener("submit", (event) => {
+  els.passwordForm.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (verifying) return;
+    verifying = true;
+    if (submit) {
+      submit.disabled = true;
+      submit.textContent = "正在验证…";
+    }
+
     const password = els.passwordInput?.value || "";
-    passwordIsValid(password)
-      .then((isValid) => {
-        if (isValid) {
-          unlockPage();
-          return;
+    try {
+      if (!(await passwordIsValid(password))) {
+        if (els.passwordError) {
+          els.passwordError.textContent = "密码不正确，请重新输入。";
+          els.passwordError.hidden = false;
         }
-        if (els.passwordError) els.passwordError.hidden = false;
         els.passwordInput?.select();
-      })
-      .catch(() => {
-        if (els.passwordError) els.passwordError.hidden = false;
-      });
+        return;
+      }
+      render();
+      unlockPage();
+      markActiveNav();
+    } catch {
+      if (els.passwordError) {
+        els.passwordError.textContent = "页面未能显示，请刷新后重试。";
+        els.passwordError.hidden = false;
+      }
+    } finally {
+      verifying = false;
+      if (submit) {
+        submit.disabled = false;
+        submit.textContent = enterLabel;
+      }
+    }
   });
 }
 
@@ -1239,7 +1271,7 @@ function renderBookCard(book) {
 
 function markActiveNav() {
   const cards = [...document.querySelectorAll(".book-card")];
-  const active = cards.find((card) => card.getBoundingClientRect().top > 92) || cards.at(-1);
+  const active = cards.find((card) => card.getBoundingClientRect().top > 92) || cards[cards.length - 1];
   const activeId = active?.id;
   els.bookNav.querySelectorAll("button").forEach((button) => {
     button.classList.toggle("is-active", button.dataset.target === activeId);
@@ -1361,6 +1393,7 @@ window.addEventListener("scroll", markActiveNav, { passive: true });
 applyLocalChanges();
 renderAddBookTopicOptions();
 renderAddBookTypeOptions();
-initAccessGate();
 renderHeroStats();
-render();
+if (els.passwordForm) initAccessGate();
+else render();
+window.KNOWLEDGE_MAP_READY = true;

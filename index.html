@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>阅星人学识地图</title>
     <link rel="stylesheet" href="./assets/yuexingren/yuexingren-theme.css" />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=20261205" />
   </head>
   <body class="is-locked">
     <section class="auth-gate" id="authGate" aria-label="访问验证">
@@ -20,6 +20,7 @@
             class="auth-intro__illustration"
             src="./assets/yuexingren/reading-workspace-illustration.png"
             alt=""
+            fetchpriority="low"
           />
         </div>
 
@@ -36,7 +37,7 @@
             <input id="passwordInput" type="password" autocomplete="current-password" />
           </label>
           <p class="auth-error" id="passwordError" role="alert" hidden>密码不正确，请重新输入。</p>
-          <button type="submit">进入学识地图</button>
+          <button type="submit" disabled>正在加载书单…</button>
         </form>
       </div>
     </section>
@@ -57,6 +58,7 @@
           <img
             src="./assets/yuexingren/reading-workspace-illustration.png"
             alt=""
+            fetchpriority="low"
           />
         </div>
       </header>
@@ -230,28 +232,49 @@
 
     <script>
       (() => {
-        const submit = document.querySelector('#passwordForm button[type="submit"]');
-        const showLoadError = () => {
-          const error = document.querySelector('#passwordError');
-          error.textContent = '书单加载失败，请刷新页面后重试。';
+        const form = document.querySelector("#passwordForm");
+        const submit = form.querySelector('button[type="submit"]');
+        const error = document.querySelector("#passwordError");
+        let failed = false;
+
+        function handlePendingSubmit(event) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          if (failed) location.reload();
+        }
+
+        function showLoadError(message) {
+          clearTimeout(timeout);
+          failed = true;
+          error.textContent = message;
           error.hidden = false;
-        };
-        const dataScript = document.createElement('script');
-        dataScript.src = location.protocol === 'file:' ? './data.js' : `./data.js?fresh=${Date.now()}`;
-        dataScript.onerror = showLoadError;
-        dataScript.onload = () => {
-          if (!window.LEVEL_LIBRARY && !window.L3_LIBRARY) {
-            showLoadError();
+          submit.textContent = "重新加载";
+          submit.disabled = false;
+        }
+
+        form.addEventListener("submit", handlePendingSubmit, true);
+        const timeout = setTimeout(() => showLoadError("书单加载超时，请重新加载。"), 12000);
+        const dataScript = document.createElement("script");
+        dataScript.async = false;
+        dataScript.src = location.protocol === "file:" ? "./data.js" : `./data.js?fresh=${Date.now()}`;
+        dataScript.onerror = () => showLoadError("书单加载失败，请重新加载。");
+
+        const appScript = document.createElement("script");
+        appScript.async = false;
+        appScript.src = "./app.js?v=20261205";
+        appScript.onerror = () => showLoadError("页面加载失败，请重新加载。");
+        appScript.onload = () => {
+          if ((!window.LEVEL_LIBRARY && !window.L3_LIBRARY) || !window.KNOWLEDGE_MAP_READY) {
+            showLoadError("页面未能启动，请重新加载。");
             return;
           }
-          const appScript = document.createElement('script');
-          appScript.src = './app.js?v=20261202';
-          appScript.onerror = showLoadError;
-          appScript.onload = () => { submit.disabled = false; };
-          document.body.append(appScript);
+          clearTimeout(timeout);
+          form.removeEventListener("submit", handlePendingSubmit, true);
+          error.hidden = true;
+          submit.textContent = "进入学识地图";
+          submit.disabled = false;
         };
-        submit.disabled = true;
-        document.body.append(dataScript);
+        document.body.append(dataScript, appScript);
       })();
     </script>
   </body>

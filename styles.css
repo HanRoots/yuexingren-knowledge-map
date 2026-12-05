@@ -16,6 +16,8 @@
   --lime-soft: var(--yxr-lime-soft);
   --sky: var(--yxr-sky);
   --shadow: var(--yxr-shadow);
+  --yxr-sans: "Microsoft YaHei", "微软雅黑", "PingFang SC", system-ui, sans-serif;
+  --yxr-latin: "MiSans Latin Local", var(--yxr-sans);
 }
 
 * {
@@ -55,8 +57,7 @@ button,
 }
 
 body.is-locked .page-shell {
-  visibility: hidden;
-  pointer-events: none;
+  display: none;
 }
 
 .auth-gate {
@@ -212,10 +213,15 @@ body.is-locked .page-shell {
   transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
 
-.auth-card button:hover {
+.auth-card button:not(:disabled):hover {
   background: #b7e72c;
   border-color: #b7e72c;
   transform: translateY(-1px);
+}
+
+.auth-card button:disabled {
+  cursor: wait;
+  opacity: 0.75;
 }
 
 .page-shell {
