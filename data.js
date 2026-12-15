@@ -15,7 +15,7 @@ window.LEVEL_LIBRARY = {
     },
     {
       "id": "L4",
-      "count": 23
+      "count": 22
     },
     {
       "id": "L5",
@@ -26,7 +26,7 @@ window.LEVEL_LIBRARY = {
       "count": 10
     }
   ],
-  "total": 184,
+  "total": 183,
   "sourceFiles": [
     "/Users/han/Desktop/L1.xlsx",
     "/Users/han/Desktop/L2.xlsx",
@@ -186,7 +186,7 @@ window.LEVEL_LIBRARY = {
       "level": "L1",
       "title": "《奇先生妙小姐上》",
       "valueGoals": "认识“与众不同”的价值：身体小给小小先生带来了许多困难，但他没有停止尝试。故事让孩子认识到，每个人都有自己的特点，暂时没有做好一件事，并不代表自己没有价值。",
-      "knowledgeGoals": "（一）朗读\n1.读好长句子\n能够借助逗号、句号等标点，在恰当的位置停顿，把长句子读正确、读通顺。\n能够根据动作顺序和意思层次划分停顿，读清长句子内部的关系。\n2.读出不同句子的语气\n能够结合标点、人物处境和提示语，读出疑问、请求、惊喜、着急等不同语气。\n（二）基础知识\n1.词语积累\n绞尽脑汁、气喘吁吁、少言寡语（能够理解意思，扫清理解障碍）\n2.短语积累\n表示数量的短语\n一根大头针、半颗豌豆、一粒面包屑等\n（三）阅读\n1.按顺序提取和整理信息\n2.能够联系人物特点和前文情节，进行情节预测\n（四）创作\n1.复习“一边......一边......”句式，能够加入恰当的修饰语或结果，把人物的动作、状态和心情表达得更加具体。\n2.运用“因为……所以……”说清事情的原因和结果",
+      "knowledgeGoals": "（一）朗读\n读出不同句子的语气\n能够结合标点、人物处境和提示语，读出疑问、请求、惊喜、着急等不同语气。\n（二）基础知识\n1.词语积累\n绞尽脑汁、气喘吁吁、少言寡语（能够理解意思，扫清理解障碍）\n2.短语积累\n表示数量的短语\n一根大头针、半颗豌豆、一粒面包屑等\n（三）阅读\n1.按顺序提取和整理信息\n2.能够联系人物特点和前文情节，进行情节预测\n（四）创作\n1.复习“一边......一边......”句式，能够加入恰当的修饰语或结果，把人物的动作、状态和心情表达得更加具体。\n2.按“工作内容—遇到的问题—最终结果”进行表达创作",
       "abilityGoals": "认读能力、理解能力、概括能力、逻辑能力、表达能力、迁移运用能力",
       "abilityInferred": false,
       "id": "l1-book-local-26849c9af7",
@@ -199,7 +199,7 @@ window.LEVEL_LIBRARY = {
       "level": "L1",
       "title": "《奇先生妙小姐下》",
       "valueGoals": "通过阅读故事，引导孩子感受到整洁有序的环境能够给生活带来方便，愿意养成自己的物品自己整理、使用后及时归位的好习惯；能够正确看待人物的不同特点，在感受故事幽默的同时，认识到做事既要有条理，也要适度，不必因为追求绝对整洁而过分紧张。",
-      "knowledgeGoals": "（一）朗读\n读出不同句子的语气\n能够结合标点、人物处境和提示语，读出疑问、请求、惊喜、着急等不同语气。\n（二）基础知识\n1.词语积累\n喃喃自语、一尘不染、毫不留情等\n2.短语积累\n积累描写整洁小姐整理物品的一连串动词：拿起、冲出去、抹去、冲洗、熨烫、叠起\n（三）阅读\n1.通过人物行为认识人物特点（整洁小姐爱干净、做事有条理，糊涂先生粗心、健忘、经常把事情弄错）\n2.按顺序提取和整理信息\n3.能够联系人物特点和前文情节，进行情节预测\n（四）创作\n1.能够按照动作发生的先后顺序排列词语，并运用“先……然后……最后……”有顺序地介绍整理物品的过程。\n2.句式“边……边……”——复习同时发生的动作",
+      "knowledgeGoals": "（一）朗读\n读出不同句子的语气\n能够结合标点、人物处境和提示语，读出疑问、请求、惊喜、着急等不同语气。\n（二）基础知识\n1.词语积累\n喃喃自语、一尘不染、毫不留情等\n2.短语积累\n积累描写整洁小姐整理物品的一连串动词：拿起、冲出去、抹去、冲洗、熨烫、叠起\n（三）阅读\n1.通过人物行为认识人物特点（整洁小姐爱干净、做事有条理，糊涂先生粗心、健忘、经常把事情弄错）\n2.按顺序提取和整理信息\n3.能够联系人物特点和前文情节，进行情节预测\n（四）创作\n1.能够按照动作发生的先后顺序排列词语，并运用“先……然后……最后……”有顺序地介绍整理物品的过程。",
       "abilityGoals": "认读能力、理解能力、概括能力、逻辑能力、表达能力、迁移运用能力",
       "abilityInferred": false,
       "id": "l1-book-mr-men-02",
@@ -2039,27 +2039,13 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L4",
-      "title": "《水浒传》（制作中）",
-      "valueGoals": "",
-      "knowledgeGoals": "1、熟练运用分析人物形象的综合方法（结合言行、环境、他人评价等），多角度剖析《水浒传》中典型人物（如林冲、鲁智深等）的形象特征\n2、运用对比分析法分析人物性格差异对其命运走向的影响\n3、了解宋末年的历史背景，结合这一历史背景分析书中人物（如宋江、武松等）的行为动机和主要事件（如智取生辰纲等）的发展\n4、概括并学会多角度评价书中具体事件",
-      "abilityGoals": "",
-      "id": "l4-book-14",
-      "index": 140,
-      "levelIndex": 13,
-      "bookTypes": [
-        "classic",
-        "culture"
-      ]
-    },
-    {
-      "level": "L4",
       "title": "《大作家写给孩子的小散文上》",
       "valueGoals": "感知大自然的活力与魅力，乐于观察并发现生活中的美好。",
       "knowledgeGoals": "1、复习几种常见修辞手法，并能够区分、赏析表达效果（拟人、比喻、排比）\n2、认识借景抒情的手法，分析作者表达的人物情感是什么（围绕乡村、自然、童年、生活，重点分析喜爱、赞美、怀念等情感）\n3、学会在写景中描写景物色彩\n（1）色彩的多样表达\n（2）突出色彩明暗度\n（3）借物喻色\n4、认识动态描写和静态描写的概念，并能够判断并区分动态描写和静态描写\n5、能根据文字描述，展开合理想象，形成画面感",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l4-book-15",
-      "index": 141,
-      "levelIndex": 14,
+      "index": 140,
+      "levelIndex": 13,
       "bookTypes": [
         "classic",
         "prose"
@@ -2073,8 +2059,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.了解作比较、打比方、举例子、列数字的说明方法及好处\n2.掌握提问策略，学会多角度提问，并且尝试解答\n3.体会说明文中词语的准确性，并掌握相关题型的答题思路\n4.写作：我的奇思妙想",
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "id": "l4-book-16",
-      "index": 142,
-      "levelIndex": 15,
+      "index": 141,
+      "levelIndex": 14,
       "bookTypes": [
         "science"
       ]
@@ -2086,8 +2072,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.通过对文中大量人物描写的深度赏析，复习人物描写手法的鉴定方式，掌握人物描写的作用，分析人物形象、体会人物情感。\n 2.体会作家是如何运用表现手法描写、表达感情的，认识对比、明贬实褒、先抑后扬这三种表现手法，并感受作用。\n 3.写作：我的动物朋友",
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "id": "l4-book-17",
-      "index": 143,
-      "levelIndex": 16,
+      "index": 142,
+      "levelIndex": 15,
       "bookTypes": [
         "novel",
         "classic"
@@ -2100,8 +2086,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.了解写景文按一定顺序写景物的方法\n（1）空间顺序（上下左右）\n移步换景；定点换景\n（2）时间顺序\n2.复习写景方法：运用修辞、五感法\n3.深入分析人物形象（自然引出对其中人物言行、心理的分析）\n4.概括长文章（或长段落）的主要内容，体会人物心情变化\n5.学习按游览顺序写游记",
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "id": "l4-book-18",
-      "index": 144,
-      "levelIndex": 17,
+      "index": 143,
+      "levelIndex": 16,
       "bookTypes": [
         "novel",
         "classic"
@@ -2114,8 +2100,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.结合历史故事事件，分析人物形象，感受苏武坚守气节、顽强不懈的精神品质。\n2.简单复习人物形象分析方法，练习句子含义理解。\n3.学习列小标题概括：理解小标题的概念、作用与拟写方法。\n4.初步学习根据情节推进，梳理人物情感态度变化题型的答题方法。",
       "abilityGoals": "理解能力、逻辑能力、检索能力、鉴赏能力、表达能力、知识迁移能力、迁移运用",
       "id": "l4-book-19",
-      "index": 145,
-      "levelIndex": 18,
+      "index": 144,
+      "levelIndex": 17,
       "bookTypes": [
         "culture",
         "biography"
@@ -2129,8 +2115,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.借助注释等方法理解古诗词句大意，练习翻译古诗。\n2.通过李白、杜甫的诗理解诗歌中常见的意象。\n3.学会体会诗歌表达的情感：\n①了解时代背景与创作背景\n②借助注释理解诗意\n③借意象分析情感\n4.了解诗人生平，通过概括事件总结人物精神品质。",
       "abilityGoals": "认读能力、理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "id": "l4-book-20",
-      "index": 146,
-      "levelIndex": 19,
+      "index": 145,
+      "levelIndex": 18,
       "bookTypes": [
         "culture",
         "biography",
@@ -2145,8 +2131,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、能准确识别文本中对人物的外貌、语言、动作、神态、心理等描写，并分析这些描写如何直接展现人物的性格、品质和内心世界。\n2、能梳理出文本中与人物相关的具体事件，结合事件中人物的表现，分析其性格特点和精神品质。\n3、认识正面描写、侧面描写，能识别文本中通过其他人物的评价、反应，或环境的烘托等侧面描写来展现人物形象的内容，分析这些侧面描写对突出人物特点的作用。",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l4-book-25",
-      "index": 147,
-      "levelIndex": 20,
+      "index": 146,
+      "levelIndex": 19,
       "bookTypes": [
         "novel"
       ]
@@ -2158,8 +2144,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、能运用小标题概括文本片段：针对一段包含多个事件或层次的文字，梳理出 2-3 个核心层次，拟定对应的小标题。学习概括长文本。\n2、能够理解借景抒情的好处，运用环境描写抒发情感（借景抒情）。",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l4-book-27",
-      "index": 148,
-      "levelIndex": 21,
+      "index": 147,
+      "levelIndex": 20,
       "bookTypes": [
         "novel",
         "culture"
@@ -2173,8 +2159,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、感知张桂梅人物形象（作为老师的爱岗敬业、爱生如子、作为 “妈妈”关爱孩子、无私奉献） \n2、理解并掌握字词赏析题的答题技巧 \n3、能系统梳理张桂梅的核心事迹（如创办女高、家访助学、养育孤儿、红色育人），按 “主题分类” 整理素材 \n4、将积累的素材与具体作文主题结合，围绕“我敬佩的人”完成主题写作",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l4-book-28",
-      "index": 149,
-      "levelIndex": 22,
+      "index": 148,
+      "levelIndex": 21,
       "bookTypes": [
         "biography"
       ],
@@ -2187,7 +2173,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、修辞手法：通过阅读训练，掌握引用的修辞手法及作用分析;\n2、从析修辞手法、品语言风格、解情感思想三个角度掌握散文类文章的句子赏析方法；\n3、有技巧地写好状物类作文（我的心爱之物）\n4、学习借物喻人的表现手法，尝试运用借物喻人的思路进行状物写作",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-01",
-      "index": 150,
+      "index": 149,
       "levelIndex": 1,
       "bookTypes": [
         "science",
@@ -2203,7 +2189,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、通过文本分析，熟练应用【赏析人物描写】题目的答题思路和答题语言；\n2、揣摩人物内心活动（复习），积累区分情绪、情感词汇；\n3、训练概括文章内容\n4、以析促写，能够运用动作描写来突出人物情绪情感/性格品质，完成《漫画老师》的创作。",
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-02",
-      "index": 151,
+      "index": 150,
       "levelIndex": 2,
       "bookTypes": [
         "novel"
@@ -2217,7 +2203,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、复习使用表格概括故事情节，学习使用山形图概括情节\n2、初步认识故事情节的开端、发展、高潮、结局，阅读故事，学会划分情节结构\n3、掌握创造性复述的方法\n①增加细节讲述\n②变换角色，以不同口吻复述\n③变换情节顺序，设置悬念\n4、阶段测（检验学识掌握情况）",
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-03",
-      "index": 152,
+      "index": 151,
       "levelIndex": 3,
       "bookTypes": [
         "fairy",
@@ -2232,7 +2218,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、复习训练对比修辞手法的作用，体会文章情感\n2、阅读小说，学习结合资料，体会作者情感\n3、从手法和情感两个角度初步感知关键句子的作用\n4、学习分点式和综合式表述，通过小说情节，分析人物形象\n5、写作训练《二十年后的家乡》",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-04",
-      "index": 153,
+      "index": 152,
       "levelIndex": 4,
       "bookTypes": [
         "biography",
@@ -2247,7 +2233,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "１、学习判断并分析说明方法的表达效果：分类别、引资料、举例子\n２、复习多种说明方法的表达效果，规范答题语言\n３、训练说明文高频考点：某词能否删除\n４、模仿范例运用多种说明方法说明事物特征",
       "abilityGoals": "认读能力、理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-05",
-      "index": 154,
+      "index": 153,
       "levelIndex": 5,
       "bookTypes": [
         "science",
@@ -2261,7 +2247,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、掌握场景描写的概念，学会判断场景描写和环境描写的区别\n2、训练概括场景描写的内容，并体会作者描写的场景中蕴含的情感\n3、体会标题的表层义和深层义，学习分析标题的作用\n4、体会“反复”修辞的作用，掌握其表达效果的赏析\n5、写作训练《我想对您说》",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-06",
-      "index": 155,
+      "index": 154,
       "levelIndex": 6,
       "bookTypes": [
         "classic"
@@ -2275,7 +2261,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、 发现并判断文章中的静态描写、动态描写\n2、 感知不同描写下景物的特点\n3、 掌握从动静描写的角度赏析句子，复习修辞角度赏析句子\n4、 词句段运用：仿写句子，体会动静描写的作用，把画面写具体\n5、 复习写景顺序，学习在写景习作中加入动态描写，把景物变化写具体、写细腻、写鲜活",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-07",
-      "index": 156,
+      "index": 155,
       "levelIndex": 7,
       "bookTypes": [
         "prose",
@@ -2289,7 +2275,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、 通过文本分析，训练学生梳理信息、总结概括文本的能力，体会人物形象\n2、 复习检索关键句，判断文章结构\n3、 训练分层概括文本内容\n4、 结合人物行为，体会精神品质，积累与苦难之中的乐观态度相关的词汇\n5、 理解关键词句的深层含义，鉴赏其好处\n6、 理解加点词的含义，鉴赏其表达效果\n7、 结合文章内容，理解关键句子，初步赏析其表达效果\n8、 把握文章主旨，结合生活实际，学会提炼紧扣主旨和实际的启示感悟",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-08",
-      "index": 157,
+      "index": 156,
       "levelIndex": 8,
       "bookTypes": [
         "biography",
@@ -2304,7 +2290,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、迁移运用、逻辑能力、检索能力",
       "abilityInferred": false,
       "id": "l5-book-local-1a26bba36f",
-      "index": 158,
+      "index": 157,
       "levelIndex": 9,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2313,14 +2299,15 @@ window.LEVEL_LIBRARY = {
       "level": "L5",
       "title": "《童年河》",
       "valueGoals": "体会小说中大量生动的细节所表现出的人间的亲情。感受童年经历带给主人公的自我启迪和自我觉醒",
-      "knowledgeGoals": "1、 复习训练概括情节\n2、 通过分析情节和细节描写，总结概括人物形象，体会人物情感\n3、 赏析关键词句，复习从手法、内容、情感等方面体会词句的作用",
+      "knowledgeGoals": "1、 复习训练概括情节\n2、 通过分析情节和细节描写，总结概括人物形象，体会人物情感\n3、 赏析关键词句，复习从手法、内容、情感等方面体会词句的作用\n4、阶段测",
       "abilityGoals": "认读能力、理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-09",
-      "index": 159,
+      "index": 158,
       "levelIndex": 10,
       "bookTypes": [
         "novel"
-      ]
+      ],
+      "knowledgeTopics": null
     },
     {
       "level": "L5",
@@ -2329,7 +2316,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、 复习训练概括情节内容\n2、 复习训练根据正面描写和人物行为分析小说人物形象\n3、 复习体会场景描写和细节描写中蕴含的人物情感\n4、 赏析关键词句，复习从手法、内容、情感等方面体会关键词句的表达效果\n5、 训练片段写作，通过场景和细节描写来表达情感，积累实用词语、素材",
       "abilityGoals": "概括能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-10",
-      "index": 160,
+      "index": 159,
       "levelIndex": 11,
       "bookTypes": [
         "novel",
@@ -2343,7 +2330,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1、通过拆解例题，训练学生对说明文阅读题的审题理解\n2、阅读文章，总结概括说明对象的特点，明确判断依据\n3、复习对说明方法的判断和赏析，完善答题语言：列数字、作比较、举例子、打比方、分类别\n4、期末复习：总结归纳不同类型阅读理解的审题思路\n 期末复习：根据不同作文类型梳理作文素材，要求背诵记忆",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、认读能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-11",
-      "index": 161,
+      "index": 160,
       "levelIndex": 12,
       "bookTypes": [
         "science"
@@ -2351,12 +2338,12 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L5",
-      "title": "（待确认）《童年》",
-      "valueGoals": "体会无论环境多么恶劣，生活多么艰难，总有一些善良美好的人，只要怀着一颗向上的心，在龌龊的环境下也能培养出健康、正直的心灵。",
-      "knowledgeGoals": "1、把握关键情节，分析书中多样的人物形象，如，坚强勇敢的阿廖沙、慈祥善良的外祖母、暴躁专横的外祖父、乐观淳朴的小茨冈等\n2、梳理书中关键人物与阿廖沙的关系，体悟他们在阿廖沙的人生中起到的不同作用，完成对人物关系的梳理图\n3、通过整本书阅读，分别用一句话概括每章内容，尝试给每一章节取小标题\n4、了解环境描写中的社会环境，以及社会环境描写的作用（目标重点在阅读书籍）",
+      "title": "《水浒传》",
+      "valueGoals": "",
+      "knowledgeGoals": "1、熟练运用分析人物形象的综合方法（结合言行、环境、他人评价等），多角度剖析《水浒传》中典型人物（如林冲、鲁智深等）的形象特征 \n2、运用对比分析法分析人物性格差异对其命运走向的影响 \n3、了解宋末年的历史背景，结合这一历史背景分析书中人物（如宋江、武松等）的行为动机和主要事件（如智取生辰纲等）的发展 \n4、概括并学会多角度评价书中具体事件",
       "abilityGoals": "认读能力、理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-12",
-      "index": 162,
+      "index": 161,
       "levelIndex": 13,
       "bookTypes": [
         "classic"
@@ -2370,7 +2357,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "１.分析关键词句（中心句、直抒胸臆）和带有强烈情感的词语，体会文章思想感情（复习理解关键词的深层含义）\n２.关注蕴含情感的人物描写（细节描写）和景物描写（环境描写），品析语言的表达好处，体会文章思想感情\n３.概括典型事例，复习训练小标题概括起因、结果、结果，借助典型事例，体会文章思想感情\n４.围绕感受，对所见、所闻、所思进行细致描写，完成《那一刻，我长大了》习作",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-13",
-      "index": 163,
+      "index": 162,
       "levelIndex": 14,
       "bookTypes": [
         "classic"
@@ -2383,7 +2370,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.梳理重要篇章的内容，训练对故事的起因、经过、结果的概括\n2.学习训练抓住人物语言、动作、神态等描写，感受人物形象，对于复杂的人物形象进行评价\n3..通过诵读、评书等形式感受古代白话文的特点，对于不理解的词语，猜测词语意思\n4.学习“引、概、议、联、结”的方法写读后感",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-14",
-      "index": 164,
+      "index": 163,
       "levelIndex": 15,
       "bookTypes": [
         "classic",
@@ -2397,7 +2384,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.了解汉字的形成与演进，掌握不同字体的特征，能够判断不同字体\n2.学会阅读多种材料组合的非连续性文本，能通过多种渠道获取信息，领会文本的意思\n3.学会搜集信息，运用简单的研究报告进行汉字研究",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力、问题分析能力、多角度思考能力",
       "id": "l5-book-15",
-      "index": 165,
+      "index": 164,
       "levelIndex": 16,
       "bookTypes": [
         "project",
@@ -2411,7 +2398,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.通过阅读文本，学习训练从细节描写(动作、语言、神态等）深入揣摩人物情感、心理变化（表格、流程图）和品质；\n2.以读促写，尝试从多角度具体描绘人物表现，完成习作《他_____了》；\n3.复习训练对关键词句的理解，体会人物内心\n4.复习训练对标题的理解",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-16",
-      "index": 166,
+      "index": 165,
       "levelIndex": 17,
       "bookTypes": [
         "novel",
@@ -2425,7 +2412,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.阅读经典篇章，结合典型事例，分析人物特征，同时训练根据人物特征概括相关事例\n 结合典型事例，分析人物特征\n 根据人物特征概括相关事例\n2.训练以批注的形式分析细节描写在体现人物特点上的表达效果\n3.学习通过侧面描写（描写他人反应）和借助对比、衬托的写作手法来体现主要人物的特点（集中写作目标）\n4.通过小说中一波三折的情节设置，感受小说波澜起伏、扣人心弦的魅力",
       "abilityGoals": "认读能力、理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "id": "l5-book-18",
-      "index": 167,
+      "index": 166,
       "levelIndex": 18,
       "bookTypes": [
         "classic"
@@ -2438,7 +2425,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.掌握翻译文言句子的方法技巧，结合译文、使用六字诀对相关文言句子进行准确翻译\n2.阅读魏晋名士故事，了解人物的思维过程，绘制思维导图，加深对文章内容的理解\n3.通过分析人物的言行，理解其思维过程，感受主要人物的特点\n4.能体会文本语言的精妙趣味，并初步了解其表达效果（双关）。\n5.写作：合理想象故事情节，将遇险经过和求生方法写具体",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力 认读能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-19",
-      "index": 168,
+      "index": 167,
       "levelIndex": 19,
       "bookTypes": [
         "classic",
@@ -2452,7 +2439,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "1.精准识别并深入赏析静态描写与动态描写的片段，分析其如何营造画面感、烘托氛围、传递作者情感\n2.能对比动静手法的不同运用效果（深化）\n3.掌握句子中动词的赏析方法（变形）",
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "id": "l5-book-20",
-      "index": 169,
+      "index": 168,
       "levelIndex": 20,
       "bookTypes": [
         "prose"
@@ -2466,7 +2453,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l5-book-local-700147a4ce",
-      "index": 170,
+      "index": 169,
       "levelIndex": 21,
       "bookTypes": [
         "classic"
@@ -2480,7 +2467,7 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "",
       "abilityGoals": "",
       "id": "l5-book-23",
-      "index": 171,
+      "index": 170,
       "levelIndex": 22,
       "bookTypes": [
         "classic"
@@ -2494,7 +2481,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-5ffc2766d7",
-      "index": 172,
+      "index": 171,
       "levelIndex": 1,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2507,7 +2494,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-9251d376de",
-      "index": 173,
+      "index": 172,
       "levelIndex": 2,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2520,7 +2507,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-160e5d6577",
-      "index": 174,
+      "index": 173,
       "levelIndex": 3,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2533,7 +2520,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-76a3fbf4bd",
-      "index": 175,
+      "index": 174,
       "levelIndex": 4,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2546,7 +2533,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "abilityInferred": false,
       "id": "l6-book-local-7bfa0ef2e8",
-      "index": 176,
+      "index": 175,
       "levelIndex": 5,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2559,7 +2546,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-aaecc4271c",
-      "index": 177,
+      "index": 176,
       "levelIndex": 6,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2572,7 +2559,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "逻辑能力、理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-7b5cc2bef8",
-      "index": 178,
+      "index": 177,
       "levelIndex": 7,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2585,7 +2572,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-aaf91d9083",
-      "index": 179,
+      "index": 178,
       "levelIndex": 8,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2598,22 +2585,23 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "检索能力、理解能力、问题分析能力、知识迁移能力、逻辑能力、多⻆度思考能力、鉴赏能力、表达能力、概括能力",
       "abilityInferred": false,
       "id": "l6-book-local-83e838cb14",
-      "index": 180,
+      "index": 179,
       "levelIndex": 9,
       "bookTypes": [],
       "knowledgeTopics": null
     },
     {
       "level": "L6",
-      "title": "《我在故宫修文物》",
-      "valueGoals": "",
-      "knowledgeGoals": "",
-      "abilityGoals": "",
+      "title": "《名人传》",
+      "valueGoals": "1通过贝多芬的经历，理解以乐观的心态面对困难的伟大；\n2.领会罗曼·罗兰的“英雄主义”，并能够从中汲取成长和面对困难的力量",
+      "knowledgeGoals": "1.阅读书籍，了解贝多芬人生中的重要经历，并概括相关情节。\n2.通过分析文本，体会人物内心，感受贝多芬的人物形象。\n3.结合相关资料，尝试从不同方面评价贝多芬。",
+      "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "abilityInferred": false,
       "id": "l6-book-local-313124ac2e",
-      "index": 181,
+      "index": 180,
       "levelIndex": 10,
-      "bookTypes": []
+      "bookTypes": [],
+      "knowledgeTopics": null
     },
     {
       "level": "L3",
@@ -2623,7 +2611,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "abilityInferred": false,
       "id": "l3-book-local-5b3559e81a",
-      "index": 182,
+      "index": 181,
       "levelIndex": 22,
       "bookTypes": [
         "novel",
@@ -2639,7 +2627,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、表达能力、概括能力、逻辑能力、鉴赏能力、迁移能力",
       "abilityInferred": false,
       "id": "l3-book-local-b37fd9eb2e",
-      "index": 183,
+      "index": 182,
       "levelIndex": 23,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2652,8 +2640,8 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "abilityInferred": false,
       "id": "l4-book-local-77c4fbf109",
-      "index": 184,
-      "levelIndex": 23,
+      "index": 183,
+      "levelIndex": 22,
       "bookTypes": [],
       "knowledgeTopics": null
     }
