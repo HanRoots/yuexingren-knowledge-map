@@ -19,14 +19,14 @@ window.LEVEL_LIBRARY = {
     },
     {
       "id": "L5",
-      "count": 22
+      "count": 23
     },
     {
       "id": "L6",
       "count": 10
     }
   ],
-  "total": 183,
+  "total": 184,
   "sourceFiles": [
     "/Users/han/Desktop/L1.xlsx",
     "/Users/han/Desktop/L2.xlsx",
@@ -2054,16 +2054,18 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L4",
-      "title": "《灰尘的旅行》",
-      "valueGoals": "体会科普文的语言特色，感受语言之美，爱上科普作品类书籍。",
-      "knowledgeGoals": "1.了解作比较、打比方、举例子、列数字的说明方法及好处\n2.掌握提问策略，学会多角度提问，并且尝试解答\n3.体会说明文中词语的准确性，并掌握相关题型的答题思路\n4.写作：我的奇思妙想",
-      "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
-      "id": "l4-book-16",
+      "title": "《苏武牧羊》",
+      "valueGoals": "通过北海牧羊的故事，感知苏武顽强不懈、坚守气节的精神品格。",
+      "knowledgeGoals": "1.结合历史故事事件，分析人物形象，感受苏武坚守气节、顽强不懈的精神品质。\n2.简单复习人物形象分析方法，练习句子含义理解。\n3.学习列小标题概括：理解小标题的概念、作用与拟写方法。\n4.初步学习根据情节推进，梳理人物情感态度变化题型的答题方法。",
+      "abilityGoals": "理解能力、逻辑能力、检索能力、鉴赏能力、表达能力、知识迁移能力、迁移运用",
+      "id": "l4-book-19",
       "index": 141,
       "levelIndex": 14,
       "bookTypes": [
-        "science"
-      ]
+        "culture",
+        "biography"
+      ],
+      "knowledgeTopics": null
     },
     {
       "level": "L4",
@@ -2095,16 +2097,15 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L4",
-      "title": "《苏武牧羊》",
-      "valueGoals": "通过北海牧羊的故事，感知苏武顽强不懈、坚守气节的精神品格。",
-      "knowledgeGoals": "1.结合历史故事事件，分析人物形象，感受苏武坚守气节、顽强不懈的精神品质。\n2.简单复习人物形象分析方法，练习句子含义理解。\n3.学习列小标题概括：理解小标题的概念、作用与拟写方法。\n4.初步学习根据情节推进，梳理人物情感态度变化题型的答题方法。",
-      "abilityGoals": "理解能力、逻辑能力、检索能力、鉴赏能力、表达能力、知识迁移能力、迁移运用",
-      "id": "l4-book-19",
+      "title": "《灰尘的旅行》",
+      "valueGoals": "体会科普文的语言特色，感受语言之美，爱上科普作品类书籍。",
+      "knowledgeGoals": "1.了解作比较、打比方、举例子、列数字的说明方法及好处\n2.掌握提问策略，学会多角度提问，并且尝试解答\n3.体会说明文中词语的准确性，并掌握相关题型的答题思路\n4.写作：我的奇思妙想",
+      "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
+      "id": "l4-book-16",
       "index": 144,
       "levelIndex": 17,
       "bookTypes": [
-        "culture",
-        "biography"
+        "science"
       ],
       "knowledgeTopics": null
     },
@@ -2365,17 +2366,18 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L5",
-      "title": "《三国演义》",
-      "valueGoals": "感知在历史长河中，英雄人物的鲜活和生命力\n感知本书传达出的天下观：大一统，统一天下；以及本书对中国传统文化精神的赞颂；\n了解历史小说真假交织的特点，让学生辩证看待历史小说；且了解作者本人主观偏好所带来的局限性；",
-      "knowledgeGoals": "1.梳理重要篇章的内容，训练对故事的起因、经过、结果的概括\n2.学习训练抓住人物语言、动作、神态等描写，感受人物形象，对于复杂的人物形象进行评价\n3..通过诵读、评书等形式感受古代白话文的特点，对于不理解的词语，猜测词语意思\n4.学习“引、概、议、联、结”的方法写读后感",
-      "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
-      "id": "l5-book-14",
+      "title": "《世说新语》",
+      "valueGoals": "1.感受文言文的独特魅力；2.感知魏晋时期的文人风骨；",
+      "knowledgeGoals": "1.掌握翻译文言句子的方法技巧，结合译文、使用六字诀对相关文言句子进行准确翻译\n2.阅读魏晋名士故事，了解人物的思维过程，绘制思维导图，加深对文章内容的理解\n3.通过分析人物的言行，理解其思维过程，感受主要人物的特点\n4.能体会文本语言的精妙趣味，并初步了解其表达效果（双关）。\n5.写作：合理想象故事情节，将遇险经过和求生方法写具体",
+      "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力 认读能力、迁移运用、逻辑能力、检索能力",
+      "id": "l5-book-19",
       "index": 163,
       "levelIndex": 15,
       "bookTypes": [
-        "classic",
-        "culture"
-      ]
+        "culture",
+        "classic"
+      ],
+      "knowledgeTopics": null
     },
     {
       "level": "L5",
@@ -2420,17 +2422,18 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L5",
-      "title": "《世说新语》",
-      "valueGoals": "1.感受文言文的独特魅力；2.感知魏晋时期的文人风骨；",
-      "knowledgeGoals": "1.掌握翻译文言句子的方法技巧，结合译文、使用六字诀对相关文言句子进行准确翻译\n2.阅读魏晋名士故事，了解人物的思维过程，绘制思维导图，加深对文章内容的理解\n3.通过分析人物的言行，理解其思维过程，感受主要人物的特点\n4.能体会文本语言的精妙趣味，并初步了解其表达效果（双关）。\n5.写作：合理想象故事情节，将遇险经过和求生方法写具体",
-      "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力 认读能力、迁移运用、逻辑能力、检索能力",
-      "id": "l5-book-19",
+      "title": "《三国演义》",
+      "valueGoals": "感知在历史长河中，英雄人物的鲜活和生命力\n感知本书传达出的天下观：大一统，统一天下；以及本书对中国传统文化精神的赞颂；\n了解历史小说真假交织的特点，让学生辩证看待历史小说；且了解作者本人主观偏好所带来的局限性；",
+      "knowledgeGoals": "1.梳理重要篇章的内容，训练对故事的起因、经过、结果的概括\n2.学习训练抓住人物语言、动作、神态等描写，感受人物形象，对于复杂的人物形象进行评价\n3..通过诵读、评书等形式感受古代白话文的特点，对于不理解的词语，猜测词语意思\n4.学习“引、概、议、联、结”的方法写读后感",
+      "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
+      "id": "l5-book-14",
       "index": 167,
       "levelIndex": 19,
       "bookTypes": [
-        "classic",
-        "culture"
-      ]
+        "culture",
+        "classic"
+      ],
+      "knowledgeTopics": null
     },
     {
       "level": "L5",
@@ -2447,14 +2450,26 @@ window.LEVEL_LIBRARY = {
     },
     {
       "level": "L5",
+      "title": "待定《我在故宫修文物》",
+      "valueGoals": "",
+      "knowledgeGoals": "",
+      "abilityGoals": "",
+      "abilityInferred": false,
+      "id": "l5-book-local-4ee68030d5",
+      "index": 169,
+      "levelIndex": 21,
+      "bookTypes": []
+    },
+    {
+      "level": "L5",
       "title": "《骆驼祥子》",
       "valueGoals": "感受作者对时代之下底层劳动人民悲惨命运的同情，以及对当时恶劣社会制度的批判。",
       "knowledgeGoals": "1.复习概括情节主要内容、分析修辞手法\n2.复习分析人物形象（第二单元）\n3.复习通过描写体会人物内心（第四单元）\n4.复习描写人物的基本方法（第五单元）\n5.复习分析人物的思维过程（第六单元）",
       "abilityGoals": "认读能力、理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l5-book-local-700147a4ce",
-      "index": 169,
-      "levelIndex": 21,
+      "index": 170,
+      "levelIndex": 22,
       "bookTypes": [
         "classic"
       ],
@@ -2467,8 +2482,8 @@ window.LEVEL_LIBRARY = {
       "knowledgeGoals": "",
       "abilityGoals": "",
       "id": "l5-book-23",
-      "index": 170,
-      "levelIndex": 22,
+      "index": 171,
+      "levelIndex": 23,
       "bookTypes": [
         "classic"
       ]
@@ -2481,7 +2496,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-5ffc2766d7",
-      "index": 171,
+      "index": 172,
       "levelIndex": 1,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2494,7 +2509,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-9251d376de",
-      "index": 172,
+      "index": 173,
       "levelIndex": 2,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2507,7 +2522,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-160e5d6577",
-      "index": 173,
+      "index": 174,
       "levelIndex": 3,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2520,7 +2535,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-76a3fbf4bd",
-      "index": 174,
+      "index": 175,
       "levelIndex": 4,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2533,7 +2548,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "abilityInferred": false,
       "id": "l6-book-local-7bfa0ef2e8",
-      "index": 175,
+      "index": 176,
       "levelIndex": 5,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2546,7 +2561,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-aaecc4271c",
-      "index": 176,
+      "index": 177,
       "levelIndex": 6,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2559,7 +2574,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "逻辑能力、理解能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-7b5cc2bef8",
-      "index": 177,
+      "index": 178,
       "levelIndex": 7,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2572,7 +2587,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、逻辑能力、概括能力、鉴赏能力、表达能力、检索能力、知识迁移能力",
       "abilityInferred": false,
       "id": "l6-book-local-aaf91d9083",
-      "index": 178,
+      "index": 179,
       "levelIndex": 8,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2585,7 +2600,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "检索能力、理解能力、问题分析能力、知识迁移能力、逻辑能力、多⻆度思考能力、鉴赏能力、表达能力、概括能力",
       "abilityInferred": false,
       "id": "l6-book-local-83e838cb14",
-      "index": 179,
+      "index": 180,
       "levelIndex": 9,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2598,7 +2613,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "概括能力、鉴赏能力、理解能力、表达能力、认读能力、迁移运用、逻辑能力、检索能力",
       "abilityInferred": false,
       "id": "l6-book-local-313124ac2e",
-      "index": 180,
+      "index": 181,
       "levelIndex": 10,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2611,7 +2626,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "abilityInferred": false,
       "id": "l3-book-local-5b3559e81a",
-      "index": 181,
+      "index": 182,
       "levelIndex": 22,
       "bookTypes": [
         "novel",
@@ -2627,7 +2642,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、表达能力、概括能力、逻辑能力、鉴赏能力、迁移能力",
       "abilityInferred": false,
       "id": "l3-book-local-b37fd9eb2e",
-      "index": 182,
+      "index": 183,
       "levelIndex": 23,
       "bookTypes": [],
       "knowledgeTopics": null
@@ -2640,7 +2655,7 @@ window.LEVEL_LIBRARY = {
       "abilityGoals": "理解能力、概括能力、逻辑能力、表达能力、检索能力、鉴赏能力、迁移运用",
       "abilityInferred": false,
       "id": "l4-book-local-77c4fbf109",
-      "index": 183,
+      "index": 184,
       "levelIndex": 22,
       "bookTypes": [],
       "knowledgeTopics": null
